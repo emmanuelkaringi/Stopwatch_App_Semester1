@@ -33,7 +33,7 @@ The application provides a simple yet functional stopwatch that can start, stop,
 ---
 
 ## 🚀 Getting Started
-Head over to the website here: 
+Head over to the website here: https://emmanuelkaringi.github.io/Stopwatch_App_Semester1/
 
 ## 📖 How to Use
 1. Click **Start** (or press **S**) to begin the stopwatch.
