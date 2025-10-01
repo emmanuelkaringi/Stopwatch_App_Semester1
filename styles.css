@@ -1,0 +1,237 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #8B0000;
+}
+
+/* Header */
+header {
+    width: 100%;
+    background-color: #4B0000;
+    padding: 10px 0;
+    border-bottom: 2px solid #FFC107;
+    box-shadow: 0 2px 5px rgba(255, 193, 7, 0.3);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.header-content {
+    font-size: 14px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+/* Theme toggle button */
+#theme-toggle {
+    font-size: 14px;
+    padding: 5px 10px;
+    width: 150px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #FFC107;
+    color: black;
+    transition: background 0.3s, color 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: #FFCA28;
+}
+
+/* Stopwatch container */
+#stopwatch-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 70px;
+}
+
+#timer-display {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    padding: 10px 20px;
+    border: 2px solid #4B0000;
+    border-radius: 5px;
+    background-color: #2F0000;
+    color: white;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Timer states */
+.timer-running {
+    border: 2px solid #FFC107;
+    background-color: #28a745;
+}
+
+.timer-stopped {
+    border: 2px solid #FF4500;
+    background-color: #dc3545;
+}
+
+.timer-reset {
+    border: 2px solid #4B0000;
+    background-color: #FFC107;
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Individual button colors */
+#start {
+    background-color: #28a745;
+    color: white;
+}
+
+#start:hover {
+    background-color: #218838;
+}
+
+#lap {
+    background-color: #007bff;
+    color: white;
+}
+
+#lap:hover {
+    background-color: #0056b3;
+}
+
+#stop {
+    background-color: #dc3545;
+    color: white;
+}
+
+#stop:hover {
+    background-color: #c82333;
+}
+
+#reset {
+    background-color: #FFC107;
+    color: black;
+}
+
+#reset:hover {
+    background-color: #FFCA28;
+}
+
+/* Lap container */
+#lap-container {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 300px;
+    background-color: #4B0000;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#lap-container h3 {
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: white;
+}
+
+#lap-list {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    color: white;
+}
+
+#lap-list li {
+    padding: 5px;
+    border-bottom: 1px solid #8B0000;
+}
+
+/* Button group responsiveness */
+.button-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Responsive styles */
+@media (max-width: 600px) {
+    #timer-display {
+        font-size: 36px;
+        padding: 8px 16px;
+    }
+
+    button {
+        padding: 8px 16px;
+        font-size: 14px;
+        width: 70px;
+        height: 70px;
+    }
+
+    #stopwatch-container {
+        padding: 15px;
+        width: 90%;
+        padding-bottom: 50px;
+    }
+
+    .button-group {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Light Mode */
+body.light-mode {
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+body.light-mode header {
+    background-color: #e9ecef;
+    border-bottom: 2px solid #4B0000;
+    color: #212529;
+}
+
+body.light-mode #timer-display {
+    background-color: #ffffff;
+    color: #212529;
+    border: 2px solid #4B0000;
+}
+
+body.light-mode #lap-container {
+    background-color: #e9ecef;
+    color: #212529;
+}
+
+body.light-mode #lap-container h3,
+body.light-mode #lap-list,
+body.light-mode #lap-list li {
+    color: #212529;
+}
+
+body.light-mode .header-content p {
+    color: #212529;
+}
